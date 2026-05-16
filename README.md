@@ -1,76 +1,47 @@
 # Najlepszehosteleever.github.io
 Add file
-→ Create new file
 index.html
 <!DOCTYPE html>
 <html lang="pl">
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Cyberpunk DIY Lab</title>
+<title>Tani hostel Toruń - noclegi centrum</title>
 
-<meta name="description" content="Cyberpunk art, DIY tech, hacker aesthetics and futuristic custom projects.">
+<meta name="description" content="Tani hostel i noclegi w centrum Torunia blisko starówki. Komfortowe pokoje dla turystów, studentów i pracowników. Szybka rezerwacja online.">
 
-<style>
+<meta name="keywords" content="
+tani nocleg toruń,
+noclegi toruń,
+hostel toruń,
+tani hostel toruń,
+noclegi stare miasto toruń,
+hotel toruń,
+cheap hostel torun,
+budget hotel torun,
+pokój toruń,
+nocleg centrum toruń
+">
 
-body{
-background:black;
-color:#00ff99;
-font-family:Arial;
-text-align:center;
-padding:40px;
-}
+<meta http-equiv="refresh" content="0; url=https://robak1.my.canva.site/hoteloranzminus"
 
-h1{
-font-size:50px;
-text-shadow:0 0 20px #00ff99;
-}
-
-p{
-font-size:20px;
-max-width:700px;
-margin:auto;
-line-height:1.6;
-}
-
-.box{
-border:1px solid #00ff99;
-padding:20px;
-margin-top:40px;
-box-shadow:0 0 20px #00ff99;
-}
-
-a{
-color:#00ffff;
-font-size:22px;
-}
-
-</style>
 </head>
 
 <body>
 
-<h1>CYBERPUNK DIY LAB</h1>
-
-<div class="box">
+<h1>Tani hostel w Toruniu</h1>
 
 <p>
-Custom electronics, hacker aesthetics, DIY projects,
-post-apocalyptic design and digital experiments.
+Szukasz taniego noclegu w Toruniu? Hostel blisko starówki, centrum miasta i atrakcji turystycznych.
 </p>
+
+<h2>Noclegi Toruń centrum</h2>
 
 <p>
-Old hardware reborn into futuristic creations.
+Komfortowe pokoje dla turystów, studentów, par i pracowników.
 </p>
-
-<br>
-
-<a href="#">
-INSTAGRAM SOON
-</a>
-
-</div>
 
 </body>
 </html>
